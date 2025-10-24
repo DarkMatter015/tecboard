@@ -24,7 +24,7 @@ function App() {
     },
     {
       id: 4,
-      nome: 'inteligência artificial`'
+      nome: 'inteligência artificial'
     },
     {
       id: 5,
@@ -38,10 +38,10 @@ function App() {
 
   const [eventos, setEventos] = useState([
     {
-      capa: 'https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_1.png',
+      capa: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSakJbMYWo7OfUPcZ8IyUjPDz1zE1PS5Cs56Q&s',
       tema: temas[0],
       data: new Date(),
-      titulo: 'Mulheres no Front'
+      titulo: 'Exemplo de Evento Front'
     }
   ])
 
